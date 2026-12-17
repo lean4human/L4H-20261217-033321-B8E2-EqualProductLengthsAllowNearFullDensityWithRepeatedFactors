@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-033321-B8E2-EqualProductLengthsAllowNearFullDensityWithRepeatedFactors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "632fa257fecf6009e9d5246456a84ea65f3e9b35b2d7ebaae5a868a82fddfc65",
+      "source": {
+        "revision": "bb9f7b72c67353a08c526f3e371e4b451550bf36",
+        "path": "README.md",
+        "sha256": "2a0f9ccaf87d13dcc8cdbea7e65cd5d6e92fc3cae09a1c6a0711d876771d3db4",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems no. 786, first question in the main paragraph, read with the notes on repeated factors and Thomas Bloom’s post 4066 of 2 February 2026.",
+        "prior_credit": "Paul Erdős posed the density question. Thomas Bloom identifies the version allowing repeated factors. Theorem 2 of Erdős, Ruzsa and Sárközi supplies the one-half upper bound through the totally additive extension of product length described in the proof reference."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, does there exist a set $A$ of positive integers with natural density $d>1-\\varepsilon$ such that any two nonempty finite products of elements of $A$ can be equal only if they have the same number of factors? Factors may repeat in either product.",
+          "title": "Near-full natural density when equal products force equal lengths and factors may repeat",
+          "value": "Formalizing the density question with repetitions fixes the exact existence claim that the additive-function argument can refute."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，是否存在自然密度 $d>1-\\varepsilon$ 的正整数集合 $A$，使得由 $A$ 中元素组成的任意两个非空有限乘积只有在因子个数相同时才可能相等？ 两个乘积均允许重复取因子。",
+          "title": "因子可重复时，等积必等长的正整数集能否具有接近一的自然密度",
+          "value": "将允许因子重复的密度问题写成精确的存在命题，使加性函数论证所否证的对象可以直接核验。"
+        }
+      }
+    }
+  }
 }
